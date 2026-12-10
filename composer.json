@@ -2,6 +2,7 @@
     "name": "ucf/admissions-child-theme",
     "description": "Child theme of the UCF WordPress Theme for the Undergraduate Admissions website.  Built with the Athena Framework.",
     "type": "wordpress-theme",
+    "license": "GPL-3.0-or-later",
     "require": {
         "composer/installers": "~1.0"
     }
